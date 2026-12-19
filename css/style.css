@@ -132,3 +132,4 @@ h1,h2,h3,.lv b,.tac b,.kn dt,.cn b,.cl b,.ps b,.pw b,.slot b{overflow-wrap:break
 @media(max-width:860px){.eleven .task li{display:flex;align-items:baseline;min-width:0;flex:0 1 auto}.eleven .task li .st{min-width:0;overflow:hidden;text-overflow:ellipsis}.eleven .task li b{flex:none}}
 @media(max-width:400px){.eleven .task li{font-size:12px;padding:3px 5px}.eleven .pts span{display:none}.eleven .pips i{width:8px;height:8px;border-width:1px}}
 .ps b{hyphens:manual}@media(max-width:520px){.ps b{font-size:15px;line-height:1.15}.ps button{padding:6px 8px}}
+@media(max-width:380px){.nav nav a{font-size:13px;padding-inline:2px}}
